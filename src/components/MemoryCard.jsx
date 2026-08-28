@@ -19,7 +19,7 @@ function MemoryCard({ card, isFlipped, isMatched, onClick }) {
           className="
             absolute inset-0
             flex items-center justify-center
-            rounded-2xl
+            rounded-md  md:rounded-2xl
             bg-blue-600
             text-4xl
             shadow-lg
@@ -35,7 +35,7 @@ function MemoryCard({ card, isFlipped, isMatched, onClick }) {
             absolute inset-0
             flex items-center justify-center
             overflow-hidden
-            rounded-2xl
+            rounded-md  md:rounded-2xl
             bg-white
             shadow-lg
             [backface-visibility:hidden]
