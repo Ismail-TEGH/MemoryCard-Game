@@ -229,7 +229,7 @@ const handlePlayAgain = () => {
   const gridColsMap = { 12: 'grid-cols-4', 16: 'grid-cols-4', 20: 'grid-cols-5', 24: 'grid-cols-6', 28: 'grid-cols-7', 32: 'grid-cols-8' };
 
   return (
-    <div className="min-h-screen bg-slate-900 md:p-10 p-4 text-white">
+    <div className="min-h-screen bg-slate-900 md:p-10 p-2 text-white">
       <button
         onClick={handleCancel}
         className="
@@ -247,13 +247,13 @@ const handlePlayAgain = () => {
       >
         ← Leave Game
       </button>
-<div className="flex flex-col justify-between min-h-[90dvh]  overflow-hidden p-4 md:max-w-4xl mx-auto   "> 
+<div className="flex flex-col justify-between min-h-[90dvh]  overflow-hidden md:p-4 md:max-w-4xl mx-auto   "> 
   
    <div className="w-full space-y-2">
     <div className="text-lg text-center font-bold">
       Memory Match
     </div>
-    <div className="rounded-xl bg-white/10 p-4 text-center">
+    <div className="rounded-xl bg-white/10  md:p-4 py-4 text-center">
       <p className="text-sm text-slate-400">Cards</p>
       <p className="text-2xl font-bold">{cards.length}</p>
     </div>
